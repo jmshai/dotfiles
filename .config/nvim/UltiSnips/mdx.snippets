@@ -8,3 +8,37 @@ draft: false
 ---
 $0
 endsnippet
+
+snippet dm "display/block math" b
+\$\$
+
+$1
+
+\$\$
+$0
+endsnippet
+
+snippet mk "inline math" w
+\$${1}\$$0
+endsnippet
+
+snippet bf "bold" w
+**$1**$0
+endsnippet
+
+snippet ii "italic" w
+*$1*$0
+endsnippet
+
+snippet ic "inline code" w
+\`$1\`$0
+endsnippet 
+
+snippet cb "code block" b
+\`\`\`${1: language}
+
+$2
+
+\`\`\`
+$0
+endsnippet
